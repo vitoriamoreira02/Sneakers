@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Produto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Detalhes do Produto</h1>
+    </header>
+
+    <main class="container">
+
+        <!-- Área de detalhes do produto -->
+        <section class="product-details">
+
+            <!-- Imagem do produto -->
+            <div class="product-image">
+                <img src="img/tenis4.jpg" alt="Sneaker 4">
+            </div>
+
+            <div class="product-info">
+
+                <h2>Sneaker 1</h2>
+
+                <p class="descricao">
+                    Este sneaker é muito bom pelo fato de possuir
+                    conforto, qualidade e um design moderno.
+                </p>
+
+                <p class="preco">
+                    R$ <span>129,99</span>
+                </p>
+
+
+                <!-- Seleção do tamanho -->
+                <label for="tamanho">Tamanho:</label>
+
+                <select id="tamanho" name="tamanho">
+                    <option value="">Selecione</option>
+                    <option value="38">38</option>
+                    <option value="39">39</option>
+                    <option value="40">40</option>
+                    <option value="41">41</option>
+                    <option value="42">42</option>
+                </select>
+
+
+                <!-- Seleção da quantidade -->
+                <label for="quantidade">Quantidade:</label>
+
+                <input type="number" id="quantidade" name="quantidade" min="1" value="1">
+
+
+                <!-- Botão de compra -->
+                <a href="cadatro.html" class="btn-comprar">
+                    Comprar agora
+                </a>
+
+
+                <!-- Botão para voltar -->
+                <a href="index.html" class="btn-voltar">
+                    Voltar para a galeria
+                </a>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>
+            Galeria dos Sneakers &copy; 2026
+        </p>
+    </footer>
+</body>
+
+</html>

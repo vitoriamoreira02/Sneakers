@@ -1,0 +1,414 @@
+/* Seleciona todos os elementos da página */
+* {
+    padding: 0; /* Remove o espaçamento interno padrão */
+    margin: 0; /* Remove a margem padrão */
+    box-sizing: border-box; /* Inclui padding e borda no tamanho do elemento */
+    font-family: Helvetica; /* Define a fonte padrão */ 
+}
+
+
+/* Estiliza o elemento <header> */
+header {
+    background-color: #be83e6;
+    color: #fff;
+    padding: 15px; /* Espaçamento interno */
+    text-align: center;
+    border-bottom: 2px solid #a01fd3; /* Borda inferior */
+}
+
+
+/* Estiliza o elemento com a classe .container */
+.container {
+    background-color: #eee;
+    min-height: 60vh; /* Altura mínima de 60% da tela */
+    padding: 50px;
+}
+
+
+/* CONTAINER DOS PRODUTOS */
+
+/* Estiliza o elemento com a classe .products-container */
+.products-container {
+    max-width: 1200px; /* Define uma largura máxima */
+    margin: 0 auto; /* Centraliza o container */ 
+}
+
+
+/* CARDS DOS PRODUTOS */
+
+/* Estiliza todos os elementos com a classe .card */
+.card {
+    width: 31%; /* Cada card ocupa aproximadamente 31% */
+    display: inline-block; /* Permite colocar os cards lado a lado */
+    margin: 1% 1%; /* Espaçamento externo dos cards */
+    padding: 15px; /* Espaçamento interno dos cards */
+}
+
+
+/* IMAGENS DOS PRODUTOS */
+
+/* Estiliza as imagens dos cards */
+.card .product-image {
+    height: 300px; /* Define a altura da imagem */
+    width: 100%; /* Ocupa toda a largura do card */
+    margin-bottom: 10px; /* Espaço abaixo da imagem */
+    object-fit: cover; /* Faz a imagem preencher toda a área disponível */
+    object-position: center; /* Centraliza a imagem dentro da área */
+}
+
+
+/* TÍTULOS DOS PRODUTOS */
+
+/* Estiliza os títulos <h3> dos produtos */
+h3 {
+    margin-bottom: 10px; /* Espaço abaixo do título */
+    color: #c366e7;
+    border-left: 5px solid #a963e2; /* Borda esquerda */
+    padding-left: 7px; /* Espaço entre a borda e o texto */
+    font-size: 24px; /* Tamanho da fonte */
+}
+
+
+/* PARÁGRAFOS DOS CARDS */
+
+/*
+   Seleciona os <p> que estão dentro dos elementos
+   que possuem a classe .card
+*/
+.card p {
+    margin-bottom: 10px; /* Espaço abaixo dos parágrafos */
+}
+
+
+/* TEXTO EM NEGRITO */
+
+/* Seleciona elementos que possuem a classe .bold */
+.bold {
+    font-weight: bold; /* Deixa o texto em negrito */
+}
+
+
+/* Estiliza os elementos com a classe .btn */
+.btn {
+    display: block; /* Faz o link ocupar uma linha */
+    width: 100%; /* Ocupa toda a largura disponível */
+    text-align: center; /* Centraliza o texto */
+    text-transform: uppercase; /* Transforma o texto em maiúsculo */
+    text-decoration: none; /* Remove o sublinhado do link */
+    background-color: #a43ee9;
+    color: #fff;
+    padding: 15px; /* Espaçamento interno */
+    border-radius: 5px; /* Arredonda os cantos */
+    transition: .5s; /* Suaviza a mudança de cor */
+}
+
+
+.btn:hover {
+    background-color: #b350cc;
+}
+
+
+/* ÁREA DE DETALHES */
+
+.product-details {
+    max-width: 1000px; /*Define a largura máxima */
+    margin: 0 auto; /* Centraliza o conteúdo */
+    background-color: #fff; 
+    padding: 30px; /* Espaçamento interno */
+}
+
+/*
+   Define o tamanho da imagem que está
+   dentro da área .product-image.
+*/
+.product-details .product-image img {
+    width: 100%; /* Ocupa toda a largura disponível */
+    height: 400px; /* Define a altura da imagem */
+    object-fit: cover; /* Faz a imagem preencher o espaço */
+    object-position: center; /* Centraliza a imagem */
+}
+
+.product-details .product-image {
+    width: 48%; /* Ocupa aproximadamente metade do espaço */
+    display: inline-block; /* Permite ficar ao lado das informações */
+    vertical-align: top; /* Alinha pelo topo */ 
+}
+
+/* Área que contém as informações do produto */
+.product-info {
+    width: 48%; /* Ocupa aproximadamente metade do espaço */
+    display: inline-block; /* Permite ficar ao lado da imagem */
+    vertical-align: top; /* Alinha pelo topo */
+    padding: 20px; /* Espaçamento interno */
+}
+
+/* Estiliza o título <h2> */
+.product-info h2 {
+    color: #cc66e6;
+    /* Cor roxo */
+    font-size: 32px;
+    /* Tamanho da fonte */
+    margin-bottom: 20px;
+    /* Espaço abaixo do título */
+}
+
+/* Estiliza a descrição do produto */
+.descricao {
+    font-size: 18px;
+    /* Tamanho da fonte */
+    line-height: 1.5;
+    /* Espaçamento entre as linhas */
+    margin-bottom: 20px;
+    /* Espaço abaixo da descrição */
+}
+
+.preco {
+    font-size: 20px;
+    /* Tamanho da fonte */
+    margin-bottom: 25px;
+    /* Espaço abaixo do preço */
+}
+
+
+/* Destaca o valor do produto */
+.preco span {
+    font-size: 30px;
+    /* Aumenta o tamanho do preço */
+    font-weight: bold;
+    /* Deixa o preço em negrito */
+    color: #b443e0;
+    /* Cor roxo */
+}
+
+/* Estiliza os textos dos campos */
+.product-info label {
+    display: block; /* Faz o label ocupar uma linha */
+    margin-bottom: 5px; /* Espaço abaixo do texto */
+    font-weight: bold; /* Deixa o texto em negrito */
+}
+
+/* Campo de seleção e quantidade */
+.product-info select,
+.product-info input {
+    width: 100%; /* Ocupa toda a largura disponível */
+    padding: 12px; /* Espaçamento interno */
+    margin-bottom: 20px; /* Espaço abaixo do campo */
+    border: 1px solid #ccc; /* Borda cinza */
+    border-radius: 5px; /* Arredonda os cantos */
+    font-size: 16px; /* Tamanho do texto */
+}
+
+/* Estiliza o botão de comprar */
+.btn-comprar {
+    display: block; /* Faz o link ocupar uma linha */
+    width: 100%; /* Ocupa toda a largura disponível */
+    text-align: center; /* Centraliza o texto */
+    text-transform: uppercase; /* Transforma o texto em maiúsculo */
+    text-decoration: none; /* Remove o sublinhado */
+    background-color: #d896f7; /* Cor de fundo verde */
+    color: #fff; /* Cor do texto branca */
+    padding: 15px; /* Espaçamento interno */
+    border-radius: 5px; /* Arredonda os cantos */
+    margin-bottom: 10px; /* Espaço abaixo do botão */
+    transition: .5s; /* Suaviza a mudança de cor */
+}
+
+/* Efeito quando o mouse passa sobre o botão */
+.btn-comprar:hover {
+    background-color: #560f64; /* Altera a cor do botão */
+}
+
+/* Estiliza o botão de voltar */
+.btn-voltar {
+    display: block; /* Faz o link ocupar uma linha */
+    width: 100%; /* Ocupa toda a largura disponível */
+    text-align: center; /* Centraliza o texto */
+    text-decoration: none; /* Remove o sublinhado */
+    background-color: #cd89ec; /* Cor de fundo cinza */
+    color: #fff; /* Cor do texto branca */
+    padding: 15px; /* Espaçamento interno */
+    border-radius: 5px; /* Arredonda os cantos */
+    transition: .5s; /* Suaviza a mudança de cor */
+}
+
+
+/* Efeito quando o mouse passa sobre o botão */
+.btn-voltar:hover {
+    background-color: #a840e4; /* Altera a cor do botão */
+}
+
+/* ÁREA PRINCIPALNDO PAGAMENTO */
+
+.checkout {
+    max-width: 800px; /*Define a largura máxima do formulário */
+    margin: 0 auto; /*Centraliza o formulário*/
+    background-color: white; /*Fundo branco*/
+    padding: 30px; /*Espaçamento interno*/
+}
+
+.checkout h2 {
+    color:rgb(213, 105, 247);
+    font-size: 30px; /* Tamanho do título */
+    margin-bottom: 10px; /* Espaço abaixo do título */
+}
+
+.checkout-descrcao {
+    font-size: 16px; /*Tamanho do texto */
+    margin-bottom: 25px; /* Espaço abaixo da descrição */
+}
+
+.campo {
+    margin-bottom: 20px; /* Espaço entre os campos */
+}
+
+/* TEXTOS DOS CAMPOS */
+
+.campo label,
+.campo-metade label {
+    display: block; /* Faz o label ocupar uma linha */
+    margin-bottom: 5px; /* Espaço entre o label e o campo */
+    font-weight: bold; /* Deixa o texto em negrito */
+}
+
+/* CAMPOS DE TEXTO */
+
+.campo input,
+.campo-metade input,
+.campo select {
+    width: 100%; /* Ocupa toda a largura disponível */
+    padding: 12px; /* Espaçamento interno */
+    border: 1px solid #ccc; 
+    font-size: 16px; /* Tamanho do texto */
+}
+
+/* CAMPOS DE NÚMERO E COMPLEMENTO */
+
+.campo-menor {
+    margin-bottom: 20px;
+}
+
+/* Cada campo ocupa aproximadamente metade da linhas */
+
+.campo-metade {
+    width: 48%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* Espaçamento entre os dois campos */
+
+.campo-metade:first-child {
+    margin-right: 3%;
+}
+
+.campo select {
+    background-color: #fff;
+}
+
+/* EFEITO AO CLICAR NOS CAMPOS */
+
+.campo input:focus,
+.campo-metade input:focus,
+.campo select:focus {
+    outline: none; /* Remove o contono padrão */
+    border-color: #a01fd3;
+}
+
+/* BOTÃO CONTINUAR */
+ 
+.checkout.btn-comprar {
+    margin-top: 10px;
+}
+
+/* ÁREA DO PAGAMENTO */
+ 
+.pagamento-cartao {
+    max-width: 800px; /* Define a largura máxima */
+    margin: 0 auto; /* Centraliza a área */
+    background-color: #fff; /* Fundo branco */
+    padding: 30px; /* Espaçamento interno */
+}
+ 
+/* TÍTULO */
+ 
+.pagamento-cartao h2 {
+    color: #be44e4; /* Cor verde */
+    font-size: 30px; /* Tamanho do título */
+    margin-bottom: 10px; /* Espaço abaixo */
+}
+ 
+/* CAMPOS */
+ 
+.pagamento-cartao .campo {
+    margin-bottom: 20px; /* Espaço entre os campos */
+}
+ 
+/* LABELS */
+ 
+.pagamento-cartao label {
+    display: block; /* Coloca o label em uma linha */
+    margin-bottom: 5px; /* Espaço abaixo */
+    font-weight: bold; /* Texto em negrito */
+}
+ 
+/* INPUTS E SELECT */
+ 
+.pagamento-cartao input,
+.pagamento-cartao select {
+    width: 100%; /* Ocupa toda a lagura */
+    padding: 12px; /* Espaçamento interno */
+    border: 1px solid #ccc; /* Borda cinza */
+    border-radius: 5px; /* Arredonda os cantos */
+    font-size: 16px; /* Tamanho do texto */
+}
+ 
+/* VALIDADE E CVV */
+ 
+.campo-cartao {
+    margin-bottom: 20px; /* Espaço abaixo */
+}
+ 
+.campo-cartao .campo-metade {
+    width: 48%; /* Ocupa 48% da largura */
+    display: inline-block; /* Coloca os campos lado a lado */
+    vertical-align: top; /* Alinha pelo topo */
+}
+ 
+/* Espaço entre validade e CVV */
+ 
+.campo-cartao .campo-metade:first-child {
+    margin-right: 3%;
+}
+ 
+.resumo-pedido {
+    background-color: #eee; /* Fundo cinza claro */
+    padding: 20px; /* Espaçamento interno */
+    margin-bottom: 20px; /* Espaço abaixo */
+    border-radius: 5px; /* Arredonda os cantos */
+}
+
+.resumo-pedido h3 {
+    margin-bottom: 15px; /* Espaço abaixo */
+}
+
+.resumo-pedido p {
+    margin-bottom: 10px; /* Espaço entre as informações */
+}
+
+.resumo-pedido p {
+    font-weight: bold; /* Texto em negrito */
+}
+
+/* Estiliza o elemento <footer> */
+footer {
+    background-color: #cd8cf3;
+    /* Cor de fundo verde */
+    color: #fff;
+    /* Cor do texto branca */
+    border-top: 3px solid #b87ce9;
+    /* Borda superior */
+    text-align: center;
+    /* Centraliza o texto */
+    padding: 80px;
+    /* Espaçamento interno */
+}
